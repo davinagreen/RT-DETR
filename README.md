@@ -1,9 +1,11 @@
 # AgroPest-12 Insect Detection & Classification
 
-**COMP9517 Computer Vision (UNSW) — Group project comparing multiple detectors on agricultural pest images.**
+**COMP9517 Computer Vision (UNSW) — Full group project comparing traditional ML, YOLO, Faster R-CNN, and RT-DETR on agricultural pest images.**
 
 [![Course](https://img.shields.io/badge/Course-COMP9517-blue)](https://www.unsw.edu.au/course-outlines/course-outline#year=2025&term=Term%203&deliveryMode=In%20Person&deliveryFormat=Standard&teachingTerm=Term%203&courseCode=COMP9517&activityGroupId=1)
 [![Dataset](https://img.shields.io/badge/Dataset-AgroPest--12-green)](https://www.kaggle.com/datasets/swlee1/agropest12)
+
+> End-to-end pipeline: preprocessing → training → evaluation → visualization across **4 detector families** on 12 insect classes.
 
 ## Overview
 
@@ -36,8 +38,8 @@ A shared **[preprocessing pipeline](data_preprocess/)** (denoise, CLAHE, sharpen
 ## Quick start
 
 ```bash
-git clone https://github.com/davinagreen/RT-DETR.git
-cd RT-DETR
+git clone https://github.com/davinagreen/agropest-insect-detection.git
+cd agropest-insect-detection
 pip install -r requirements.txt
 ```
 
