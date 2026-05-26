@@ -36,8 +36,8 @@ A shared **[preprocessing pipeline](data_preprocess/)** (denoise, CLAHE, sharpen
 ## Quick start
 
 ```bash
-git clone https://github.com/davinagreen/agropest-insect-detection.git
-cd agropest-insect-detection
+git clone https://github.com/davinagreen/RT-DETR.git
+cd RT-DETR
 pip install -r requirements.txt
 ```
 
