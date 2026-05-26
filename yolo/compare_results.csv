@@ -1,0 +1,18 @@
+model,model,data preprocessing,learning rate,optimizer,epoch,batch size,mAP50,mAP5090,ACC
+yolo11_50epoch_yolo11m-50epoch_runs_detect_yolo11m,11m,Y,0.001,Adam,50,4,0.7666,0.4601,0.9343
+yolo11_10epoch_yolo11m-10epoch_runs_detect_yolo11m,11m,Y,0.001,Adam,10,4,0.6302,0.3707,0.8742
+yolo11_50epoch_yolo11n-50epoch_runs_detect_yolo11n,11n,Y,0.001,Adam,50,4,0.776,0.4588,0.9215
+yolo11_10epoch_yolo11n-10epoch_runs_detect_yolo11n,11n,Y,0.001,Adam,10,4,0.6784,0.3937,0.8909
+yolo11_50epoch_yolo11s-50epoch_runs_detect_yolo11s,11s,Y,0.001,Adam,50,4,0.7672,0.4648,0.9322
+yolo11_10epoch_yolo11s-10epoch_runs_detect_yolo11s,11s,Y,0.001,Adam,10,4,0.682,0.4057,0.8958
+ft_8m_epoch200,8m,Y,0.003,Adam,200,16,0.8284,0.5029,0.9425
+yolo8_50epoch_yolo8m-50epoch_runs_detect_yolov8m,8m,Y,0.001,Adam,50,4,0.7636,0.4471,0.9314
+yolo8_10epoch_yolo8m-10epoch_runs_detect_yolov8m,8m,Y,0.001,Adam,10,4,0.7063,0.4118,0.9008
+yolo8_50epoch_yolo8n-50epoch_runs_detect_yolov8n,8n,Y,0.001,Adam,50,4,0.7738,0.4501,0.9293
+ft_epoch150,8n,Y,0.001,Adam,150,16,0.7543,0.4466,0.9206
+yolo8_10epoch_yolo8n-10epoch_runs_detect_yolov8n,8n,Y,0.001,Adam,10,4,0.6745,0.3779,0.89
+ft_head_freeze,8n,Y,0.003,SGD,20,8,0.6274,0.3562,0.8708
+ft_head_finetune_aug,8n,Y,0.003,AdamW,10,110,0.586,0.3158,0.8447
+yolo8_50epoch_yolo8n-without-datapreproc_detect_yolov8n_custom,8n,N,0.001,Adam,50,114,0.2202,0.0948,0.6468
+yolo8_50epoch_yolo8s-50epoch_runs_detect_yolov8s,8s,Y,0.001,Adam,50,4,0.7575,0.4414,0.927
+yolo8_10epoch_yolo8s-10epoch_runs_detect_yolov8s,8s,Y,0.001,Adam,10,4,0.6638,0.372,0.8892

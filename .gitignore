@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Model weights & large artifacts (download at train time)
+*.pt
+*.pth
+*.onnx
+*.weights
+*.ckpt
+
+# Data (use Kaggle AgroPest-12 — do not commit dataset)
+crop-pests-dataset/
+data/
+datasets/
+*.zip
+
+# Logs & runs
+runs/
+wandb/
+*.log
+
+# OS / editor temp
+~$*
+*.tmp
